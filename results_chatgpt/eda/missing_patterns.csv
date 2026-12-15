@@ -1,0 +1,24 @@
+,count
+Complete,300
+"Skin thickness, Insulin",168
+Insulin,157
+"Blood pressure, Skin thickness, Insulin",30
+Glucose,19
+Pregnancies,19
+Blood pressure,9
+"Blood pressure, Insulin",9
+BMI,8
+"Blood pressure, Skin thickness, Insulin, BMI",8
+"Skin thickness, Insulin, BMI",7
+"Glucose, Skin thickness, Insulin",7
+"Glucose, Insulin",6
+"Insulin, BMI",6
+"Pregnancies, Insulin",3
+"Glucose, Blood pressure",2
+"Glucose, Blood pressure, Skin thickness, Insulin",2
+"Glucose, Blood pressure, Insulin",2
+"Pregnancies, Skin thickness, Insulin",2
+"Glucose, Skin thickness, Insulin, BMI",1
+"Skin thickness, Insulin, Age",1
+Age,1
+"Pregnancies, Blood pressure, Skin thickness, Insulin",1

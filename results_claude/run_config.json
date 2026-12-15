@@ -1,0 +1,55 @@
+{
+  "arguments": {
+    "input": "MLNN_assignment_data_2026A.xlsx",
+    "sheet": "0",
+    "output_dir": "results_claude",
+    "quick": "False",
+    "retune_repeated_splits": "False"
+  },
+  "random_seed": 42,
+  "test_sizes": {
+    "80:20": 0.2,
+    "70:30": 0.3
+  },
+  "n_configurations": 10,
+  "n_folds": 5,
+  "primary_metric": "roc_auc",
+  "decision_threshold": 0.5,
+  "target_sensitivity": 0.85,
+  "n_bootstrap": 1000,
+  "repeated_split_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "environment": {
+    "python": "3.14.2",
+    "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.39",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "openpyxl": "3.1.5",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.4.1"
+  },
+  "runtime_seconds": 355.7,
+  "n_warnings": 0
+}

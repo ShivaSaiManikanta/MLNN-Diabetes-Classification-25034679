@@ -1,0 +1,13 @@
+split,model,imputation,cv_roc_auc,cv_ap
+80:20,Random Forest,median + indicators (used),0.837 ± 0.021,0.738 ± 0.045
+80:20,Random Forest,"median, no indicators",0.838 ± 0.020,0.732 ± 0.041
+80:20,Random Forest,iterative (MICE-style) + indicators,0.824 ± 0.015,0.705 ± 0.048
+80:20,XGBoost,median + indicators (used),0.841 ± 0.015,0.741 ± 0.043
+80:20,XGBoost,"median, no indicators",0.839 ± 0.017,0.734 ± 0.050
+80:20,XGBoost,iterative (MICE-style) + indicators,0.828 ± 0.017,0.713 ± 0.051
+70:30,Random Forest,median + indicators (used),0.834 ± 0.033,0.739 ± 0.062
+70:30,Random Forest,"median, no indicators",0.833 ± 0.034,0.738 ± 0.062
+70:30,Random Forest,iterative (MICE-style) + indicators,0.826 ± 0.043,0.723 ± 0.075
+70:30,XGBoost,median + indicators (used),0.833 ± 0.037,0.741 ± 0.067
+70:30,XGBoost,"median, no indicators",0.831 ± 0.038,0.737 ± 0.063
+70:30,XGBoost,iterative (MICE-style) + indicators,0.826 ± 0.044,0.718 ± 0.069

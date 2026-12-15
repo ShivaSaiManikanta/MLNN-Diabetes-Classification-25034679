@@ -1,0 +1,5 @@
+split,error,n_Logistic regression,n_Random Forest,n_XGBoost,shared_by_all_three,shared_RF_XGB,union
+80:20,FN,15,13,13,12,13,16
+80:20,FP,28,25,30,21,25,34
+70:30,FN,25,23,21,17,20,31
+70:30,FP,36,36,35,27,33,44
