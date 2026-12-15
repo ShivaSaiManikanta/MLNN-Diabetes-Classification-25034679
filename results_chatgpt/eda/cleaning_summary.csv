@@ -1,9 +1,0 @@
-variable,blank,text_missing,format_recovered,usable_recovered,numeric_text,invalid_numeric,missing_final,missing_pct
-Pregnancies,0,25,41,41,41,0,25,3.2552083333333335
-Glucose,15,19,65,65,65,5,39,5.078125
-Blood pressure,17,4,66,64,75,42,63,8.203125
-Skin thickness,0,0,0,0,0,227,227,29.557291666666668
-Insulin,47,0,16,0,16,363,410,53.385416666666664
-BMI,0,20,85,84,85,10,30,3.90625
-Pedigree function,0,0,116,116,116,0,0,0.0
-Age,0,0,0,0,0,2,2,0.26041666666666663
