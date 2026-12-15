@@ -1,0 +1,8 @@
+feature,n_missing,pct_missing_non_diabetic,pct_missing_diabetic,test,p_value
+pregnancies,25,3.0,3.7,Chi-square,0.741
+glucose,39,5.0,5.2,Chi-square,1
+blood_pressure,63,8.0,8.6,Chi-square,0.887
+skin_thickness,227,27.8,32.8,Chi-square,0.169
+insulin,410,52.0,56.0,Chi-square,0.329
+bmi,30,3.6,4.5,Chi-square,0.687
+age,2,0.2,0.4,Fisher exact,1

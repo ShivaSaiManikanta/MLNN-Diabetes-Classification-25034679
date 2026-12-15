@@ -1,0 +1,11 @@
+column,Explicit missing (blank / '?' / 'missing'),Format repaired (units / quotes / comma),Impossible zero -> NaN,Out-of-range value -> NaN,Sentinel -999 -> NaN,Text label harmonised to 0/1,Word 'zero' -> 0 (then treated as missing)
+pregnancies,25,43,0,0,0,0,0
+glucose,34,66,5,0,0,0,0
+blood_pressure,21,76,33,0,9,0,0
+skin_thickness,0,0,230,0,0,0,0
+insulin,47,0,369,0,0,0,16
+bmi,21,85,10,0,0,0,0
+diabetes_pedigree,0,119,0,0,0,0,0
+age,0,0,0,2,0,0,0
+outcome,0,0,0,0,0,326,0
+TOTAL,148,389,647,2,9,326,16

@@ -1,0 +1,37 @@
+scope,metric,comparison,mean_diff,sd_diff,wins_A,corrected_t,corrected_p,naive_p
+models within 80:20,roc_auc,XGBoost − Random Forest,0.0005,0.0098,10/20,0.1,0.925,0.817
+models within 80:20,roc_auc,Random Forest − Logistic regression,0.0087,0.0154,15/20,1.02,0.319,0.0212
+models within 80:20,roc_auc,XGBoost − Logistic regression,0.0092,0.0161,12/20,1.04,0.311,0.0194
+models within 80:20,average_precision,XGBoost − Random Forest,0.0104,0.0172,17/20,1.11,0.282,0.0137
+models within 80:20,average_precision,Random Forest − Logistic regression,0.0135,0.0266,14/20,0.93,0.365,0.0345
+models within 80:20,average_precision,XGBoost − Logistic regression,0.024,0.0292,17/20,1.49,0.151,0.0016
+models within 80:20,balanced_accuracy,XGBoost − Random Forest,-0.0081,0.02,7/20,-0.74,0.466,0.084
+models within 80:20,balanced_accuracy,Random Forest − Logistic regression,0.0298,0.0291,16/20,1.87,0.078,0.0002
+models within 80:20,balanced_accuracy,XGBoost − Logistic regression,0.0217,0.0263,16/20,1.5,0.149,0.0016
+models within 80:20,recall,XGBoost − Random Forest,-0.0028,0.0352,7/20,-0.14,0.887,0.7279
+models within 80:20,recall,Random Forest − Logistic regression,0.0546,0.0459,16/20,2.17,0.043,0.0
+models within 80:20,recall,XGBoost − Logistic regression,0.0519,0.0419,16/20,2.26,0.036,0.0
+models within 70:30,roc_auc,XGBoost − Random Forest,-0.0007,0.0086,10/20,-0.12,0.908,0.7199
+models within 70:30,roc_auc,Random Forest − Logistic regression,0.0067,0.0145,12/20,0.66,0.515,0.0537
+models within 70:30,roc_auc,XGBoost − Logistic regression,0.006,0.0182,13/20,0.47,0.641,0.1578
+models within 70:30,average_precision,XGBoost − Random Forest,0.009,0.0147,16/20,0.89,0.385,0.0126
+models within 70:30,average_precision,Random Forest − Logistic regression,0.0027,0.033,10/20,0.12,0.907,0.7188
+models within 70:30,average_precision,XGBoost − Logistic regression,0.0117,0.0287,12/20,0.59,0.561,0.0824
+models within 70:30,balanced_accuracy,XGBoost − Random Forest,-0.0011,0.0123,10/20,-0.13,0.896,0.6861
+models within 70:30,balanced_accuracy,Random Forest − Logistic regression,0.0273,0.0236,16/20,1.67,0.111,0.0001
+models within 70:30,balanced_accuracy,XGBoost − Logistic regression,0.0262,0.0254,17/20,1.49,0.153,0.0002
+models within 70:30,recall,XGBoost − Random Forest,0.0074,0.0321,9/20,0.33,0.743,0.3157
+models within 70:30,recall,Random Forest − Logistic regression,0.0512,0.0436,16/20,1.7,0.106,0.0
+models within 70:30,recall,XGBoost − Logistic regression,0.0586,0.047,17/20,1.8,0.088,0.0
+80:20 vs 70:30,roc_auc,Logistic regression,-0.0026,,,-0.37,0.715,
+80:20 vs 70:30,average_precision,Logistic regression,-0.0077,,,-0.64,0.525,
+80:20 vs 70:30,balanced_accuracy,Logistic regression,0.0009,,,0.11,0.91,
+80:20 vs 70:30,recall,Logistic regression,0.0157,,,0.87,0.389,
+80:20 vs 70:30,roc_auc,Random Forest,-0.0006,,,-0.06,0.952,
+80:20 vs 70:30,average_precision,Random Forest,0.0032,,,0.2,0.843,
+80:20 vs 70:30,balanced_accuracy,Random Forest,0.0034,,,0.34,0.733,
+80:20 vs 70:30,recall,Random Forest,0.0191,,,1.03,0.309,
+80:20 vs 70:30,roc_auc,XGBoost,0.0006,,,0.07,0.946,
+80:20 vs 70:30,average_precision,XGBoost,0.0045,,,0.31,0.76,
+80:20 vs 70:30,balanced_accuracy,XGBoost,-0.0036,,,-0.34,0.736,
+80:20 vs 70:30,recall,XGBoost,0.009,,,0.49,0.628,

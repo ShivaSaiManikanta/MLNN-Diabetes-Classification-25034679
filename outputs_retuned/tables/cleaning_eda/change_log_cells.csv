@@ -1,0 +1,1538 @@
+row_id,column,raw_value,new_value,issue,action
+11,pregnancies,"'""2""'",2.0,quoted number,converted to number
+26,pregnancies,"'""9""'",9.0,quoted number,converted to number
+51,pregnancies,"'""7""'",7.0,quoted number,converted to number
+67,pregnancies,"'""7""'",7.0,quoted number,converted to number
+90,pregnancies,'? ',,missing token '?',set to NaN (missing)
+128,pregnancies,'? ',,missing token '?',set to NaN (missing)
+129,pregnancies,"'""3""'",3.0,quoted number,converted to number
+142,pregnancies,'? ',,missing token '?',set to NaN (missing)
+168,pregnancies,'? ',,missing token '?',set to NaN (missing)
+170,pregnancies,'? ',,missing token '?',set to NaN (missing)
+178,pregnancies,"'""8""'",8.0,quoted number,converted to number
+196,pregnancies,"'""11""'",11.0,quoted number,converted to number
+200,pregnancies,"'""3""'",3.0,quoted number,converted to number
+237,pregnancies,"'""3""'",3.0,quoted number,converted to number
+244,pregnancies,"'""4""'",4.0,quoted number,converted to number
+249,pregnancies,"'""10""'",10.0,quoted number,converted to number
+262,pregnancies,'? ',,missing token '?',set to NaN (missing)
+267,pregnancies,"'""4""'",4.0,quoted number,converted to number
+272,pregnancies,"'""2""'",2.0,quoted number,converted to number
+274,pregnancies,"'""2""'",2.0,quoted number,converted to number
+283,pregnancies,"'""0""'",0.0,quoted number,converted to number
+295,pregnancies,"'""2""'",2.0,quoted number,converted to number
+296,pregnancies,"'""1""'",1.0,quoted number,converted to number
+319,pregnancies,'? ',,missing token '?',set to NaN (missing)
+322,pregnancies,"'""6""'",6.0,quoted number,converted to number
+328,pregnancies,'? ',,missing token '?',set to NaN (missing)
+334,pregnancies,"'""2""'",2.0,quoted number,converted to number
+336,pregnancies,"'""12""'",12.0,quoted number,converted to number
+343,pregnancies,'? ',,missing token '?',set to NaN (missing)
+362,pregnancies,"'""1""'",1.0,quoted number,converted to number
+369,pregnancies,'? ',,missing token '?',set to NaN (missing)
+378,pregnancies,'? ',,missing token '?',set to NaN (missing)
+382,pregnancies,"'""0""'",0.0,quoted number,converted to number
+400,pregnancies,'? ',,missing token '?',set to NaN (missing)
+404,pregnancies,"'""6""'",6.0,quoted number,converted to number
+415,pregnancies,'? ',,missing token '?',set to NaN (missing)
+427,pregnancies,'? ',,missing token '?',set to NaN (missing)
+428,pregnancies,"'""4""'",4.0,quoted number,converted to number
+452,pregnancies,'? ',,missing token '?',set to NaN (missing)
+459,pregnancies,"'""1""'",1.0,quoted number,converted to number
+474,pregnancies,"'""0""'",0.0,quoted number,converted to number
+480,pregnancies,'? ',,missing token '?',set to NaN (missing)
+482,pregnancies,"'""4""'",4.0,quoted number,converted to number
+484,pregnancies,"'""0""'",0.0,quoted number,converted to number
+489,pregnancies,"'""1""'",1.0,quoted number,converted to number
+502,pregnancies,'? ',,missing token '?',set to NaN (missing)
+514,pregnancies,"'""0""'",0.0,quoted number,converted to number
+525,pregnancies,"'""6""'",6.0,quoted number,converted to number
+542,pregnancies,'? ',,missing token '?',set to NaN (missing)
+547,pregnancies,'? ',,missing token '?',set to NaN (missing)
+549,pregnancies,"'""5""'",5.0,quoted number,converted to number
+592,pregnancies,'? ',,missing token '?',set to NaN (missing)
+605,pregnancies,'? ',,missing token '?',set to NaN (missing)
+611,pregnancies,"'""0""'",0.0,quoted number,converted to number
+614,pregnancies,'? ',,missing token '?',set to NaN (missing)
+628,pregnancies,"'""4""'",4.0,quoted number,converted to number
+635,pregnancies,"'""2""'",2.0,quoted number,converted to number
+653,pregnancies,'? ',,missing token '?',set to NaN (missing)
+672,pregnancies,"'""9""'",9.0,quoted number,converted to number
+674,pregnancies,"'""1""'",1.0,quoted number,converted to number
+689,pregnancies,"'""3""'",3.0,quoted number,converted to number
+691,pregnancies,'? ',,missing token '?',set to NaN (missing)
+698,pregnancies,'? ',,missing token '?',set to NaN (missing)
+717,pregnancies,"'""3""'",3.0,quoted number,converted to number
+719,pregnancies,"'""3""'",3.0,quoted number,converted to number
+732,pregnancies,"'""2""'",2.0,quoted number,converted to number
+773,pregnancies,"'""4""'",4.0,quoted number,converted to number
+774,pregnancies,"'""1""'",1.0,quoted number,converted to number
+8,glucose,'116 mg/dL',116.0,embedded unit,converted to number
+9,glucose,'78 mg/dL',78.0,embedded unit,converted to number
+10,glucose,'115 mg/dL',115.0,embedded unit,converted to number
+12,glucose,'125 mg/dL',125.0,embedded unit,converted to number
+13,glucose,'?',,missing token '?',set to NaN (missing)
+14,glucose,'missing',,missing token 'missing',set to NaN (missing)
+19,glucose,nan,,blank cell,set to NaN (missing)
+31,glucose,'145 mg/dL',145.0,embedded unit,converted to number
+37,glucose,'122 mg/dL',122.0,embedded unit,converted to number
+48,glucose,'180 mg/dL',180.0,embedded unit,converted to number
+52,glucose,'105 mg/dL',105.0,embedded unit,converted to number
+56,glucose,'176 mg/dL',176.0,embedded unit,converted to number
+65,glucose,'44 mg/dL',44.0,embedded unit,converted to number
+67,glucose,'114 mg/dL',114.0,embedded unit,converted to number
+85,glucose,nan,,blank cell,set to NaN (missing)
+92,glucose,'107 mg/dL',107.0,embedded unit,converted to number
+93,glucose,'?',,missing token '?',set to NaN (missing)
+98,glucose,nan,,blank cell,set to NaN (missing)
+105,glucose,'125 mg/dL',125.0,embedded unit,converted to number
+111,glucose,'83 mg/dL',83.0,embedded unit,converted to number
+113,glucose,'171 mg/dL',171.0,embedded unit,converted to number
+130,glucose,'118 mg/dL',118.0,embedded unit,converted to number
+137,glucose,'96 mg/dL',96.0,embedded unit,converted to number
+139,glucose,'100 mg/dL',100.0,embedded unit,converted to number
+145,glucose,'108 mg/dL',108.0,embedded unit,converted to number
+147,glucose,'154 mg/dL',154.0,embedded unit,converted to number
+150,glucose,nan,,blank cell,set to NaN (missing)
+151,glucose,'147 mg/dL',147.0,embedded unit,converted to number
+175,glucose,'87 mg/dL',87.0,embedded unit,converted to number
+184,glucose,'119 mg/dL',119.0,embedded unit,converted to number
+193,glucose,nan,,blank cell,set to NaN (missing)
+194,glucose,'123 mg/dL',123.0,embedded unit,converted to number
+208,glucose,'111 mg/dL',111.0,embedded unit,converted to number
+209,glucose,'196 mg/dL',196.0,embedded unit,converted to number
+217,glucose,'112 mg/dL',112.0,embedded unit,converted to number
+222,glucose,'112 mg/dL',112.0,embedded unit,converted to number
+226,glucose,'?',,missing token '?',set to NaN (missing)
+231,glucose,nan,,blank cell,set to NaN (missing)
+236,glucose,'122 mg/dL',122.0,embedded unit,converted to number
+255,glucose,nan,,blank cell,set to NaN (missing)
+261,glucose,'193 mg/dL',193.0,embedded unit,converted to number
+266,glucose,'?',,missing token '?',set to NaN (missing)
+290,glucose,nan,,blank cell,set to NaN (missing)
+296,glucose,'128 mg/dL',128.0,embedded unit,converted to number
+299,glucose,'?',,missing token '?',set to NaN (missing)
+300,glucose,'?',,missing token '?',set to NaN (missing)
+301,glucose,'100 mg/dL',100.0,embedded unit,converted to number
+309,glucose,'missing',,missing token 'missing',set to NaN (missing)
+327,glucose,'112 mg/dL',112.0,embedded unit,converted to number
+340,glucose,'115 mg/dL',115.0,embedded unit,converted to number
+342,glucose,'178 mg/dL',178.0,embedded unit,converted to number
+347,glucose,'missing',,missing token 'missing',set to NaN (missing)
+349,glucose,'139 mg/dL',139.0,embedded unit,converted to number
+350,glucose,'116 mg/dL',116.0,embedded unit,converted to number
+360,glucose,'129 mg/dL',129.0,embedded unit,converted to number
+402,glucose,'193 mg/dL',193.0,embedded unit,converted to number
+413,glucose,'102 mg/dL',102.0,embedded unit,converted to number
+422,glucose,nan,,blank cell,set to NaN (missing)
+426,glucose,'115 mg/dL',115.0,embedded unit,converted to number
+430,glucose,'?',,missing token '?',set to NaN (missing)
+432,glucose,'95 mg/dL',95.0,embedded unit,converted to number
+436,glucose,'139 mg/dL',139.0,embedded unit,converted to number
+445,glucose,'117 mg/dL',117.0,embedded unit,converted to number
+451,glucose,nan,,blank cell,set to NaN (missing)
+459,glucose,'135 mg/dL',135.0,embedded unit,converted to number
+464,glucose,'?',,missing token '?',set to NaN (missing)
+471,glucose,nan,,blank cell,set to NaN (missing)
+478,glucose,'missing',,missing token 'missing',set to NaN (missing)
+491,glucose,'99 mg/dL',99.0,embedded unit,converted to number
+501,glucose,'195 mg/dL',195.0,embedded unit,converted to number
+510,glucose,'130 mg/dL',130.0,embedded unit,converted to number
+521,glucose,'76 mg/dL',76.0,embedded unit,converted to number
+523,glucose,'68 mg/dL',68.0,embedded unit,converted to number
+528,glucose,'87 mg/dL',87.0,embedded unit,converted to number
+531,glucose,'?',,missing token '?',set to NaN (missing)
+538,glucose,nan,,blank cell,set to NaN (missing)
+548,glucose,nan,,blank cell,set to NaN (missing)
+552,glucose,nan,,blank cell,set to NaN (missing)
+554,glucose,'84 mg/dL',84.0,embedded unit,converted to number
+573,glucose,nan,,blank cell,set to NaN (missing)
+588,glucose,'93 mg/dL',93.0,embedded unit,converted to number
+596,glucose,'82 mg/dL',82.0,embedded unit,converted to number
+613,glucose,'106 mg/dL',106.0,embedded unit,converted to number
+621,glucose,'112 mg/dL',112.0,embedded unit,converted to number
+628,glucose,'?',,missing token '?',set to NaN (missing)
+633,glucose,'?',,missing token '?',set to NaN (missing)
+635,glucose,'111 mg/dL',111.0,embedded unit,converted to number
+640,glucose,'missing',,missing token 'missing',set to NaN (missing)
+648,glucose,'missing',,missing token 'missing',set to NaN (missing)
+653,glucose,'91 mg/dL',91.0,embedded unit,converted to number
+654,glucose,'missing',,missing token 'missing',set to NaN (missing)
+657,glucose,'missing',,missing token 'missing',set to NaN (missing)
+680,glucose,'93 mg/dL',93.0,embedded unit,converted to number
+701,glucose,'127 mg/dL',127.0,embedded unit,converted to number
+709,glucose,'115 mg/dL',115.0,embedded unit,converted to number
+710,glucose,'127 mg/dL',127.0,embedded unit,converted to number
+723,glucose,'83 mg/dL',83.0,embedded unit,converted to number
+758,glucose,'128 mg/dL',128.0,embedded unit,converted to number
+759,glucose,'137 mg/dL',137.0,embedded unit,converted to number
+774,glucose,'135 mg/dL',135.0,embedded unit,converted to number
+8,blood_pressure,nan,,blank cell,set to NaN (missing)
+14,blood_pressure,'74 mmHg',74.0,embedded unit,converted to number
+22,blood_pressure,'70 mmHg',70.0,embedded unit,converted to number
+28,blood_pressure,'70 mmHg',70.0,embedded unit,converted to number
+29,blood_pressure,nan,,blank cell,set to NaN (missing)
+32,blood_pressure,'?',,missing token '?',set to NaN (missing)
+42,blood_pressure,'-999',-999.0,numeric stored as text,converted to number
+44,blood_pressure,'84 mmHg',84.0,embedded unit,converted to number
+46,blood_pressure,nan,,blank cell,set to NaN (missing)
+58,blood_pressure,'50 mmHg',50.0,embedded unit,converted to number
+98,blood_pressure,'72 mmHg',72.0,embedded unit,converted to number
+118,blood_pressure,'92 mmHg',92.0,embedded unit,converted to number
+122,blood_pressure,nan,,blank cell,set to NaN (missing)
+136,blood_pressure,'74 mmHg',74.0,embedded unit,converted to number
+151,blood_pressure,'78 mmHg',78.0,embedded unit,converted to number
+153,blood_pressure,'74 mmHg',74.0,embedded unit,converted to number
+161,blood_pressure,'-999',-999.0,numeric stored as text,converted to number
+170,blood_pressure,'68 mmHg',68.0,embedded unit,converted to number
+171,blood_pressure,'66 mmHg',66.0,embedded unit,converted to number
+181,blood_pressure,nan,,blank cell,set to NaN (missing)
+182,blood_pressure,'82 mmHg',82.0,embedded unit,converted to number
+206,blood_pressure,'70 mmHg',70.0,embedded unit,converted to number
+216,blood_pressure,'65 mmHg',65.0,embedded unit,converted to number
+220,blood_pressure,'68 mmHg',68.0,embedded unit,converted to number
+221,blood_pressure,'74 mmHg',74.0,embedded unit,converted to number
+227,blood_pressure,'66 mmHg',66.0,embedded unit,converted to number
+229,blood_pressure,'76 mmHg',76.0,embedded unit,converted to number
+230,blood_pressure,'52 mmHg',52.0,embedded unit,converted to number
+241,blood_pressure,'84 mmHg',84.0,embedded unit,converted to number
+247,blood_pressure,nan,,blank cell,set to NaN (missing)
+248,blood_pressure,'85 mmHg',85.0,embedded unit,converted to number
+253,blood_pressure,'52 mmHg',52.0,embedded unit,converted to number
+266,blood_pressure,'-999',-999.0,numeric stored as text,converted to number
+269,blood_pressure,'-999',-999.0,numeric stored as text,converted to number
+272,blood_pressure,'-999',-999.0,numeric stored as text,converted to number
+284,blood_pressure,nan,,blank cell,set to NaN (missing)
+288,blood_pressure,'74 mmHg',74.0,embedded unit,converted to number
+292,blood_pressure,'72 mmHg',72.0,embedded unit,converted to number
+308,blood_pressure,'76 mmHg',76.0,embedded unit,converted to number
+309,blood_pressure,'68 mmHg',68.0,embedded unit,converted to number
+314,blood_pressure,nan,,blank cell,set to NaN (missing)
+317,blood_pressure,'?',,missing token '?',set to NaN (missing)
+345,blood_pressure,nan,,blank cell,set to NaN (missing)
+346,blood_pressure,nan,,blank cell,set to NaN (missing)
+357,blood_pressure,'78 mmHg',78.0,embedded unit,converted to number
+362,blood_pressure,'76 mmHg',76.0,embedded unit,converted to number
+380,blood_pressure,'?',,missing token '?',set to NaN (missing)
+392,blood_pressure,'68 mmHg',68.0,embedded unit,converted to number
+394,blood_pressure,nan,,blank cell,set to NaN (missing)
+396,blood_pressure,'72 mmHg',72.0,embedded unit,converted to number
+407,blood_pressure,'64 mmHg',64.0,embedded unit,converted to number
+419,blood_pressure,nan,,blank cell,set to NaN (missing)
+427,blood_pressure,'78 mmHg',78.0,embedded unit,converted to number
+429,blood_pressure,'0 mmHg',0.0,embedded unit,converted to number
+446,blood_pressure,'70 mmHg',70.0,embedded unit,converted to number
+448,blood_pressure,'78 mmHg',78.0,embedded unit,converted to number
+452,blood_pressure,'74 mmHg',74.0,embedded unit,converted to number
+456,blood_pressure,'0 mmHg',0.0,embedded unit,converted to number
+476,blood_pressure,'90 mmHg',90.0,embedded unit,converted to number
+478,blood_pressure,'84 mmHg',84.0,embedded unit,converted to number
+480,blood_pressure,'76 mmHg',76.0,embedded unit,converted to number
+482,blood_pressure,'-999',-999.0,numeric stored as text,converted to number
+494,blood_pressure,'-999',-999.0,numeric stored as text,converted to number
+504,blood_pressure,'72 mmHg',72.0,embedded unit,converted to number
+505,blood_pressure,'68 mmHg',68.0,embedded unit,converted to number
+519,blood_pressure,'88 mmHg',88.0,embedded unit,converted to number
+527,blood_pressure,'58 mmHg',58.0,embedded unit,converted to number
+535,blood_pressure,'66 mmHg',66.0,embedded unit,converted to number
+537,blood_pressure,'56 mmHg',56.0,embedded unit,converted to number
+552,blood_pressure,'110 mmHg',110.0,embedded unit,converted to number
+555,blood_pressure,'88 mmHg',88.0,embedded unit,converted to number
+561,blood_pressure,nan,,blank cell,set to NaN (missing)
+564,blood_pressure,'66 mmHg',66.0,embedded unit,converted to number
+565,blood_pressure,nan,,blank cell,set to NaN (missing)
+574,blood_pressure,nan,,blank cell,set to NaN (missing)
+579,blood_pressure,'44 mmHg',44.0,embedded unit,converted to number
+582,blood_pressure,'70 mmHg',70.0,embedded unit,converted to number
+587,blood_pressure,'76 mmHg',76.0,embedded unit,converted to number
+619,blood_pressure,'96 mmHg',96.0,embedded unit,converted to number
+623,blood_pressure,'86 mmHg',86.0,embedded unit,converted to number
+635,blood_pressure,'60 mmHg',60.0,embedded unit,converted to number
+639,blood_pressure,'74 mmHg',74.0,embedded unit,converted to number
+640,blood_pressure,'76 mmHg',76.0,embedded unit,converted to number
+643,blood_pressure,'86 mmHg',86.0,embedded unit,converted to number
+648,blood_pressure,'-999',-999.0,numeric stored as text,converted to number
+654,blood_pressure,nan,,blank cell,set to NaN (missing)
+669,blood_pressure,'82 mmHg',82.0,embedded unit,converted to number
+688,blood_pressure,'74 mmHg',74.0,embedded unit,converted to number
+726,blood_pressure,nan,,blank cell,set to NaN (missing)
+727,blood_pressure,'94 mmHg',94.0,embedded unit,converted to number
+733,blood_pressure,'78 mmHg',78.0,embedded unit,converted to number
+739,blood_pressure,'86 mmHg',86.0,embedded unit,converted to number
+752,blood_pressure,'-999',-999.0,numeric stored as text,converted to number
+753,blood_pressure,'70 mmHg',70.0,embedded unit,converted to number
+764,blood_pressure,'?',,missing token '?',set to NaN (missing)
+768,blood_pressure,'72 mmHg',72.0,embedded unit,converted to number
+772,blood_pressure,'88 mmHg',88.0,embedded unit,converted to number
+36,insulin,nan,,blank cell,set to NaN (missing)
+67,insulin,'zero',0.0,number written as word 'zero',converted to number
+71,insulin,nan,,blank cell,set to NaN (missing)
+96,insulin,'zero',0.0,number written as word 'zero',converted to number
+99,insulin,'zero',0.0,number written as word 'zero',converted to number
+100,insulin,nan,,blank cell,set to NaN (missing)
+111,insulin,nan,,blank cell,set to NaN (missing)
+126,insulin,nan,,blank cell,set to NaN (missing)
+127,insulin,'zero',0.0,number written as word 'zero',converted to number
+180,insulin,nan,,blank cell,set to NaN (missing)
+192,insulin,nan,,blank cell,set to NaN (missing)
+207,insulin,nan,,blank cell,set to NaN (missing)
+216,insulin,nan,,blank cell,set to NaN (missing)
+217,insulin,nan,,blank cell,set to NaN (missing)
+219,insulin,nan,,blank cell,set to NaN (missing)
+274,insulin,nan,,blank cell,set to NaN (missing)
+285,insulin,nan,,blank cell,set to NaN (missing)
+289,insulin,nan,,blank cell,set to NaN (missing)
+321,insulin,nan,,blank cell,set to NaN (missing)
+324,insulin,'zero',0.0,number written as word 'zero',converted to number
+342,insulin,'zero',0.0,number written as word 'zero',converted to number
+350,insulin,'zero',0.0,number written as word 'zero',converted to number
+376,insulin,nan,,blank cell,set to NaN (missing)
+379,insulin,nan,,blank cell,set to NaN (missing)
+405,insulin,nan,,blank cell,set to NaN (missing)
+410,insulin,nan,,blank cell,set to NaN (missing)
+423,insulin,nan,,blank cell,set to NaN (missing)
+424,insulin,nan,,blank cell,set to NaN (missing)
+427,insulin,nan,,blank cell,set to NaN (missing)
+430,insulin,nan,,blank cell,set to NaN (missing)
+440,insulin,nan,,blank cell,set to NaN (missing)
+441,insulin,'zero',0.0,number written as word 'zero',converted to number
+442,insulin,'zero',0.0,number written as word 'zero',converted to number
+460,insulin,nan,,blank cell,set to NaN (missing)
+462,insulin,nan,,blank cell,set to NaN (missing)
+477,insulin,nan,,blank cell,set to NaN (missing)
+478,insulin,nan,,blank cell,set to NaN (missing)
+494,insulin,'zero',0.0,number written as word 'zero',converted to number
+504,insulin,nan,,blank cell,set to NaN (missing)
+506,insulin,nan,,blank cell,set to NaN (missing)
+508,insulin,nan,,blank cell,set to NaN (missing)
+517,insulin,nan,,blank cell,set to NaN (missing)
+519,insulin,nan,,blank cell,set to NaN (missing)
+521,insulin,'zero',0.0,number written as word 'zero',converted to number
+535,insulin,nan,,blank cell,set to NaN (missing)
+565,insulin,nan,,blank cell,set to NaN (missing)
+568,insulin,nan,,blank cell,set to NaN (missing)
+576,insulin,nan,,blank cell,set to NaN (missing)
+580,insulin,'zero',0.0,number written as word 'zero',converted to number
+592,insulin,nan,,blank cell,set to NaN (missing)
+602,insulin,nan,,blank cell,set to NaN (missing)
+616,insulin,'zero',0.0,number written as word 'zero',converted to number
+633,insulin,nan,,blank cell,set to NaN (missing)
+641,insulin,nan,,blank cell,set to NaN (missing)
+649,insulin,nan,,blank cell,set to NaN (missing)
+655,insulin,nan,,blank cell,set to NaN (missing)
+667,insulin,'zero',0.0,number written as word 'zero',converted to number
+714,insulin,nan,,blank cell,set to NaN (missing)
+718,insulin,nan,,blank cell,set to NaN (missing)
+730,insulin,nan,,blank cell,set to NaN (missing)
+748,insulin,nan,,blank cell,set to NaN (missing)
+752,insulin,'zero',0.0,number written as word 'zero',converted to number
+770,insulin,'zero',0.0,number written as word 'zero',converted to number
+6,bmi,'28.1 kg/m2',28.1,embedded unit,converted to number
+7,bmi,"'43,1'",43.1,decimal comma,converted to number
+10,bmi,"'35,3'",35.3,decimal comma,converted to number
+14,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+23,bmi,'39.3 kg/m2',39.3,embedded unit,converted to number
+28,bmi,'31.1 kg/m2',31.1,embedded unit,converted to number
+45,bmi,"'22,7'",22.7,decimal comma,converted to number
+55,bmi,"'24,4'",24.4,decimal comma,converted to number
+65,bmi,"'25,0'",25.0,decimal comma,converted to number
+68,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+78,bmi,"'24,7'",24.7,decimal comma,converted to number
+79,bmi,'32.6 kg/m2',32.6,embedded unit,converted to number
+84,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+89,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+96,bmi,"'23,8'",23.8,decimal comma,converted to number
+101,bmi,"'28,7'",28.7,decimal comma,converted to number
+104,bmi,'26.1 kg/m2',26.1,embedded unit,converted to number
+116,bmi,'34.0 kg/m2',34.0,embedded unit,converted to number
+119,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+122,bmi,'23.2 kg/m2',23.2,embedded unit,converted to number
+126,bmi,"'26,8'",26.8,decimal comma,converted to number
+127,bmi,'33.3 kg/m2',33.3,embedded unit,converted to number
+132,bmi,"'27,9'",27.9,decimal comma,converted to number
+139,bmi,'30.8 kg/m2',30.8,embedded unit,converted to number
+146,bmi,'32.4 kg/m2',32.4,embedded unit,converted to number
+152,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+155,bmi,'34.3 kg/m2',34.3,embedded unit,converted to number
+182,bmi,'39.1 kg/m2',39.1,embedded unit,converted to number
+209,bmi,'37.5 kg/m2',37.5,embedded unit,converted to number
+215,bmi,'34.2 kg/m2',34.2,embedded unit,converted to number
+233,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+238,bmi,"'43,6'",43.6,decimal comma,converted to number
+249,bmi,'31.2 kg/m2',31.2,embedded unit,converted to number
+250,bmi,'52.3 kg/m2',52.3,embedded unit,converted to number
+274,bmi,'25.2 kg/m2',25.2,embedded unit,converted to number
+283,bmi,'37.9 kg/m2',37.9,embedded unit,converted to number
+292,bmi,"'36,1'",36.1,decimal comma,converted to number
+293,bmi,'36.9 kg/m2',36.9,embedded unit,converted to number
+294,bmi,'36.6 kg/m2',36.6,embedded unit,converted to number
+306,bmi,'52.9 kg/m2',52.9,embedded unit,converted to number
+311,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+320,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+333,bmi,'23.1 kg/m2',23.1,embedded unit,converted to number
+339,bmi,"'33,8'",33.8,decimal comma,converted to number
+341,bmi,'34.2 kg/m2',34.2,embedded unit,converted to number
+348,bmi,'38.5 kg/m2',38.5,embedded unit,converted to number
+355,bmi,'34.4 kg/m2',34.4,embedded unit,converted to number
+360,bmi,'39.9 kg/m2',39.9,embedded unit,converted to number
+363,bmi,'31.2 kg/m2',31.2,embedded unit,converted to number
+375,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+382,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+386,bmi,'25.1 kg/m2',25.1,embedded unit,converted to number
+395,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+404,bmi,"'24,2'",24.2,decimal comma,converted to number
+406,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+407,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+410,bmi,'21.9 kg/m2',21.9,embedded unit,converted to number
+411,bmi,'25.9 kg/m2',25.9,embedded unit,converted to number
+412,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+416,bmi,"'26,2'",26.2,decimal comma,converted to number
+426,bmi,'30.8 kg/m2',30.8,embedded unit,converted to number
+428,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+432,bmi,"'35,0'",35.0,decimal comma,converted to number
+441,bmi,"'18,2'",18.2,decimal comma,converted to number
+453,bmi,'21.2 kg/m2',21.2,embedded unit,converted to number
+462,bmi,'25.9 kg/m2',25.9,embedded unit,converted to number
+472,bmi,"'46,1'",46.1,decimal comma,converted to number
+475,bmi,'38.8 kg/m2',38.8,embedded unit,converted to number
+481,bmi,"'25,9'",25.9,decimal comma,converted to number
+489,bmi,'40.7 kg/m2',40.7,embedded unit,converted to number
+492,bmi,"'26,1'",26.1,decimal comma,converted to number
+500,bmi,'30.1 kg/m2',30.1,embedded unit,converted to number
+507,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+511,bmi,'30.4 kg/m2',30.4,embedded unit,converted to number
+515,bmi,"'24,2'",24.2,decimal comma,converted to number
+526,bmi,'34.2 kg/m2',34.2,embedded unit,converted to number
+528,bmi,"'21,8'",21.8,decimal comma,converted to number
+533,bmi,'29.8 kg/m2',29.8,embedded unit,converted to number
+537,bmi,'33.3 kg/m2',33.3,embedded unit,converted to number
+553,bmi,"'27,4'",27.4,decimal comma,converted to number
+567,bmi,'32.4 kg/m2',32.4,embedded unit,converted to number
+569,bmi,'38.6 kg/m2',38.6,embedded unit,converted to number
+571,bmi,'31.3 kg/m2',31.3,embedded unit,converted to number
+572,bmi,'34.3 kg/m2',34.3,embedded unit,converted to number
+599,bmi,'45.3 kg/m2',45.3,embedded unit,converted to number
+607,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+617,bmi,'36.1 kg/m2',36.1,embedded unit,converted to number
+621,bmi,'28.2 kg/m2',28.2,embedded unit,converted to number
+624,bmi,"'24,2'",24.2,decimal comma,converted to number
+633,bmi,'27.4 kg/m2',27.4,embedded unit,converted to number
+639,bmi,'28.8 kg/m2',28.8,embedded unit,converted to number
+651,bmi,'28.3 kg/m2',28.3,embedded unit,converted to number
+660,bmi,'38.9 kg/m2',38.9,embedded unit,converted to number
+678,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+681,bmi,"'36,0'",36.0,decimal comma,converted to number
+701,bmi,'34.5 kg/m2',34.5,embedded unit,converted to number
+709,bmi,"'0,0'",0.0,decimal comma,converted to number
+729,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+736,bmi,'29.0 kg/m2',29.0,embedded unit,converted to number
+739,bmi,'27.4 kg/m2',27.4,embedded unit,converted to number
+742,bmi,'39.5 kg/m2',39.5,embedded unit,converted to number
+754,bmi,'39.0 kg/m2',39.0,embedded unit,converted to number
+756,bmi,'43.3 kg/m2',43.3,embedded unit,converted to number
+762,bmi,'35.5 kg/m2',35.5,embedded unit,converted to number
+770,bmi,"'30,4'",30.4,decimal comma,converted to number
+777,bmi,' missing ',,missing token 'missing',set to NaN (missing)
+3,diabetes_pedigree,"'""0.627""'",0.627,quoted number,converted to number
+4,diabetes_pedigree,"'0,351'",0.351,decimal comma,converted to number
+12,diabetes_pedigree,"'0,232'",0.232,decimal comma,converted to number
+40,diabetes_pedigree,"'""0.665""'",0.665,quoted number,converted to number
+56,diabetes_pedigree,"'0,467'",0.467,decimal comma,converted to number
+80,diabetes_pedigree,"'0,37'",0.37,decimal comma,converted to number
+90,diabetes_pedigree,"'0,324'",0.324,decimal comma,converted to number
+99,diabetes_pedigree,"'0,13'",0.13,decimal comma,converted to number
+100,diabetes_pedigree,"'0,323'",0.323,decimal comma,converted to number
+102,diabetes_pedigree,"'0,325'",0.325,decimal comma,converted to number
+103,diabetes_pedigree,"'1,222'",1.222,decimal comma,converted to number
+107,diabetes_pedigree,"'""0.93""'",0.93,quoted number,converted to number
+109,diabetes_pedigree,"'0,207'",0.207,decimal comma,converted to number
+114,diabetes_pedigree,"'0,543'",0.543,decimal comma,converted to number
+118,diabetes_pedigree,"'""0.539""'",0.539,quoted number,converted to number
+137,diabetes_pedigree,"'""0.647""'",0.647,quoted number,converted to number
+140,diabetes_pedigree,"'0,532'",0.532,decimal comma,converted to number
+143,diabetes_pedigree,"'0,268'",0.268,decimal comma,converted to number
+149,diabetes_pedigree,"'0,096'",0.096,decimal comma,converted to number
+153,diabetes_pedigree,"'0,399'",0.399,decimal comma,converted to number
+155,diabetes_pedigree,"'1,189'",1.189,decimal comma,converted to number
+167,diabetes_pedigree,"'0,743'",0.743,decimal comma,converted to number
+169,diabetes_pedigree,"'0,256'",0.256,decimal comma,converted to number
+172,diabetes_pedigree,"'0,495'",0.495,decimal comma,converted to number
+185,diabetes_pedigree,"'""0.299""'",0.299,quoted number,converted to number
+193,diabetes_pedigree,"'""0.142""'",0.142,quoted number,converted to number
+205,diabetes_pedigree,"'0,787'",0.787,decimal comma,converted to number
+207,diabetes_pedigree,"'0,324'",0.324,decimal comma,converted to number
+212,diabetes_pedigree,"'""0.355""'",0.355,quoted number,converted to number
+213,diabetes_pedigree,"'0,29'",0.29,decimal comma,converted to number
+218,diabetes_pedigree,"'0,742'",0.742,decimal comma,converted to number
+227,diabetes_pedigree,"'0,666'",0.666,decimal comma,converted to number
+230,diabetes_pedigree,"'0,652'",0.652,decimal comma,converted to number
+239,diabetes_pedigree,"'0,586'",0.586,decimal comma,converted to number
+254,diabetes_pedigree,"'0,284'",0.284,decimal comma,converted to number
+255,diabetes_pedigree,"'""0.249""'",0.249,quoted number,converted to number
+259,diabetes_pedigree,"'0,557'",0.557,decimal comma,converted to number
+266,diabetes_pedigree,"'""0.2""'",0.2,quoted number,converted to number
+268,diabetes_pedigree,"'""0.997""'",0.997,quoted number,converted to number
+284,diabetes_pedigree,"'""0.28""'",0.28,quoted number,converted to number
+304,diabetes_pedigree,"'0,422'",0.422,decimal comma,converted to number
+312,diabetes_pedigree,"'0,875'",0.875,decimal comma,converted to number
+326,diabetes_pedigree,"'0,731'",0.731,decimal comma,converted to number
+339,diabetes_pedigree,"'0,932'",0.932,decimal comma,converted to number
+345,diabetes_pedigree,"'""0.389""'",0.389,quoted number,converted to number
+363,diabetes_pedigree,"'0,583'",0.583,decimal comma,converted to number
+375,diabetes_pedigree,"'0,545'",0.545,decimal comma,converted to number
+381,diabetes_pedigree,"'0,238'",0.238,decimal comma,converted to number
+400,diabetes_pedigree,"'""0.196""'",0.196,quoted number,converted to number
+403,diabetes_pedigree,"'0,161'",0.161,decimal comma,converted to number
+418,diabetes_pedigree,"'0,258'",0.258,decimal comma,converted to number
+419,diabetes_pedigree,"'1,095'",1.095,decimal comma,converted to number
+425,diabetes_pedigree,"'""0.496""'",0.496,quoted number,converted to number
+437,diabetes_pedigree,"'""1.138""'",1.138,quoted number,converted to number
+446,diabetes_pedigree,"'""0.955""'",0.955,quoted number,converted to number
+449,diabetes_pedigree,"'""0.658""'",0.658,quoted number,converted to number
+455,diabetes_pedigree,"'0,381'",0.381,decimal comma,converted to number
+457,diabetes_pedigree,"'0,498'",0.498,decimal comma,converted to number
+459,diabetes_pedigree,"'""0.687""'",0.687,quoted number,converted to number
+466,diabetes_pedigree,"'0,258'",0.258,decimal comma,converted to number
+469,diabetes_pedigree,"'0,269'",0.269,decimal comma,converted to number
+470,diabetes_pedigree,"'0,6'",0.6,decimal comma,converted to number
+472,diabetes_pedigree,"'0,571'",0.571,decimal comma,converted to number
+488,diabetes_pedigree,"'0,365'",0.365,decimal comma,converted to number
+491,diabetes_pedigree,"'""0.294""'",0.294,quoted number,converted to number
+492,diabetes_pedigree,"'""0.551""'",0.551,quoted number,converted to number
+493,diabetes_pedigree,"'0,629'",0.629,decimal comma,converted to number
+498,diabetes_pedigree,"'""0.304""'",0.304,quoted number,converted to number
+502,diabetes_pedigree,"'0,839'",0.839,decimal comma,converted to number
+506,diabetes_pedigree,"'0,738'",0.738,decimal comma,converted to number
+514,diabetes_pedigree,"'""0.207""'",0.207,quoted number,converted to number
+520,diabetes_pedigree,"'0,304'",0.304,decimal comma,converted to number
+522,diabetes_pedigree,"'0,582'",0.582,decimal comma,converted to number
+537,diabetes_pedigree,"'1,251'",1.251,decimal comma,converted to number
+543,diabetes_pedigree,"'0,661'",0.661,decimal comma,converted to number
+556,diabetes_pedigree,"'0,422'",0.422,decimal comma,converted to number
+562,diabetes_pedigree,"'0,3'",0.3,decimal comma,converted to number
+568,diabetes_pedigree,"'0,748'",0.748,decimal comma,converted to number
+573,diabetes_pedigree,"'0,27'",0.27,decimal comma,converted to number
+575,diabetes_pedigree,"'0,43'",0.43,decimal comma,converted to number
+581,diabetes_pedigree,"'0,245'",0.245,decimal comma,converted to number
+584,diabetes_pedigree,"'""0.206""'",0.206,quoted number,converted to number
+604,diabetes_pedigree,"'""0.19""'",0.19,quoted number,converted to number
+615,diabetes_pedigree,"'0,787'",0.787,decimal comma,converted to number
+621,diabetes_pedigree,"'""1.282""'",1.282,quoted number,converted to number
+629,diabetes_pedigree,"'0,206'",0.206,decimal comma,converted to number
+632,diabetes_pedigree,"'0,148'",0.148,decimal comma,converted to number
+640,diabetes_pedigree,"'0,649'",0.649,decimal comma,converted to number
+644,diabetes_pedigree,"'0,303'",0.303,decimal comma,converted to number
+654,diabetes_pedigree,"'0,466'",0.466,decimal comma,converted to number
+655,diabetes_pedigree,"'0,269'",0.269,decimal comma,converted to number
+659,diabetes_pedigree,"'""0.155""'",0.155,quoted number,converted to number
+662,diabetes_pedigree,"'1,292'",1.292,decimal comma,converted to number
+668,diabetes_pedigree,"'0,217'",0.217,decimal comma,converted to number
+669,diabetes_pedigree,"'0,235'",0.235,decimal comma,converted to number
+671,diabetes_pedigree,"'0,43'",0.43,decimal comma,converted to number
+691,diabetes_pedigree,"'""0.828""'",0.828,quoted number,converted to number
+702,diabetes_pedigree,"'""0.904""'",0.904,quoted number,converted to number
+703,diabetes_pedigree,"'""0.483""'",0.483,quoted number,converted to number
+707,diabetes_pedigree,"'""0.118""'",0.118,quoted number,converted to number
+709,diabetes_pedigree,"'""0.261""'",0.261,quoted number,converted to number
+710,diabetes_pedigree,"'0,176'",0.176,decimal comma,converted to number
+713,diabetes_pedigree,"'0,295'",0.295,decimal comma,converted to number
+714,diabetes_pedigree,"'0,439'",0.439,decimal comma,converted to number
+716,diabetes_pedigree,"'0,352'",0.352,decimal comma,converted to number
+719,diabetes_pedigree,"'""0.97""'",0.97,quoted number,converted to number
+733,diabetes_pedigree,"'0,323'",0.323,decimal comma,converted to number
+736,diabetes_pedigree,"'""0.426""'",0.426,quoted number,converted to number
+737,diabetes_pedigree,"'0,56'",0.56,decimal comma,converted to number
+749,diabetes_pedigree,"'0,358'",0.358,decimal comma,converted to number
+751,diabetes_pedigree,"'0,408'",0.408,decimal comma,converted to number
+753,diabetes_pedigree,"'""1.182""'",1.182,quoted number,converted to number
+758,diabetes_pedigree,"'1,057'",1.057,decimal comma,converted to number
+759,diabetes_pedigree,"'0,391'",0.391,decimal comma,converted to number
+761,diabetes_pedigree,"'""0.197""'",0.197,quoted number,converted to number
+762,diabetes_pedigree,"'0,278'",0.278,decimal comma,converted to number
+774,diabetes_pedigree,"'""0.687""'",0.687,quoted number,converted to number
+776,diabetes_pedigree,"'0,258'",0.258,decimal comma,converted to number
+778,diabetes_pedigree,"'0,37'",0.37,decimal comma,converted to number
+3,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+4,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+7,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+11,outcome,'1',1.0,label variant '1',mapped to 0/1
+14,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+15,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+17,outcome,'1',1.0,label variant '1',mapped to 0/1
+18,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+19,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+21,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+23,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+25,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+28,outcome,'1',1.0,label variant '1',mapped to 0/1
+31,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+32,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+34,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+36,outcome,'0',0.0,label variant '0',mapped to 0/1
+37,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+38,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+39,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+40,outcome,'1',1.0,label variant '1',mapped to 0/1
+46,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+47,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+48,outcome,'1',1.0,label variant '1',mapped to 0/1
+53,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+55,outcome,'0',0.0,label variant '0',mapped to 0/1
+57,outcome,'No',0.0,label variant 'No',mapped to 0/1
+58,outcome,'No',0.0,label variant 'No',mapped to 0/1
+66,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+67,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+69,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+71,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+74,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+78,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+79,outcome,'0',0.0,label variant '0',mapped to 0/1
+80,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+82,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+84,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+85,outcome,'No',0.0,label variant 'No',mapped to 0/1
+89,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+92,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+94,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+95,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+96,outcome,'1',1.0,label variant '1',mapped to 0/1
+98,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+100,outcome,'No',0.0,label variant 'No',mapped to 0/1
+102,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+103,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+104,outcome,'0',0.0,label variant '0',mapped to 0/1
+106,outcome,'0',0.0,label variant '0',mapped to 0/1
+108,outcome,'0',0.0,label variant '0',mapped to 0/1
+110,outcome,'0',0.0,label variant '0',mapped to 0/1
+111,outcome,'0',0.0,label variant '0',mapped to 0/1
+113,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+114,outcome,'1',1.0,label variant '1',mapped to 0/1
+115,outcome,'0',0.0,label variant '0',mapped to 0/1
+120,outcome,'No',0.0,label variant 'No',mapped to 0/1
+121,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+122,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+124,outcome,'0',0.0,label variant '0',mapped to 0/1
+125,outcome,'No',0.0,label variant 'No',mapped to 0/1
+126,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+128,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+129,outcome,'No',0.0,label variant 'No',mapped to 0/1
+131,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+133,outcome,'1',1.0,label variant '1',mapped to 0/1
+137,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+139,outcome,'0',0.0,label variant '0',mapped to 0/1
+142,outcome,'0',0.0,label variant '0',mapped to 0/1
+143,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+146,outcome,'1',1.0,label variant '1',mapped to 0/1
+147,outcome,'No',0.0,label variant 'No',mapped to 0/1
+156,outcome,'0',0.0,label variant '0',mapped to 0/1
+158,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+162,outcome,'1',1.0,label variant '1',mapped to 0/1
+163,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+164,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+165,outcome,'No',0.0,label variant 'No',mapped to 0/1
+168,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+170,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+172,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+175,outcome,'0',0.0,label variant '0',mapped to 0/1
+178,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+182,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+186,outcome,'0',0.0,label variant '0',mapped to 0/1
+188,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+192,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+193,outcome,'0',0.0,label variant '0',mapped to 0/1
+194,outcome,'0',0.0,label variant '0',mapped to 0/1
+199,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+200,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+201,outcome,'1',1.0,label variant '1',mapped to 0/1
+205,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+206,outcome,'0',0.0,label variant '0',mapped to 0/1
+217,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+221,outcome,'1',1.0,label variant '1',mapped to 0/1
+223,outcome,'1',1.0,label variant '1',mapped to 0/1
+225,outcome,'0',0.0,label variant '0',mapped to 0/1
+227,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+228,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+229,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+231,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+232,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+238,outcome,'1',1.0,label variant '1',mapped to 0/1
+239,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+241,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+242,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+246,outcome,'1',1.0,label variant '1',mapped to 0/1
+248,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+251,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+256,outcome,'No',0.0,label variant 'No',mapped to 0/1
+258,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+259,outcome,'0',0.0,label variant '0',mapped to 0/1
+260,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+263,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+265,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+267,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+269,outcome,'1',1.0,label variant '1',mapped to 0/1
+274,outcome,'0',0.0,label variant '0',mapped to 0/1
+275,outcome,'No',0.0,label variant 'No',mapped to 0/1
+279,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+282,outcome,'0',0.0,label variant '0',mapped to 0/1
+284,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+285,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+286,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+288,outcome,'0',0.0,label variant '0',mapped to 0/1
+289,outcome,'0',0.0,label variant '0',mapped to 0/1
+291,outcome,'No',0.0,label variant 'No',mapped to 0/1
+292,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+294,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+298,outcome,'0',0.0,label variant '0',mapped to 0/1
+303,outcome,'1',1.0,label variant '1',mapped to 0/1
+305,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+307,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+309,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+313,outcome,'No',0.0,label variant 'No',mapped to 0/1
+314,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+315,outcome,'1',1.0,label variant '1',mapped to 0/1
+317,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+323,outcome,'0',0.0,label variant '0',mapped to 0/1
+325,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+328,outcome,'0',0.0,label variant '0',mapped to 0/1
+331,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+333,outcome,'0',0.0,label variant '0',mapped to 0/1
+340,outcome,'1',1.0,label variant '1',mapped to 0/1
+343,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+344,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+345,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+346,outcome,'0',0.0,label variant '0',mapped to 0/1
+348,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+349,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+350,outcome,'No',0.0,label variant 'No',mapped to 0/1
+351,outcome,'No',0.0,label variant 'No',mapped to 0/1
+352,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+353,outcome,'0',0.0,label variant '0',mapped to 0/1
+355,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+360,outcome,'1',1.0,label variant '1',mapped to 0/1
+361,outcome,'0',0.0,label variant '0',mapped to 0/1
+362,outcome,'1',1.0,label variant '1',mapped to 0/1
+363,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+367,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+370,outcome,'No',0.0,label variant 'No',mapped to 0/1
+379,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+381,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+384,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+386,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+388,outcome,'0',0.0,label variant '0',mapped to 0/1
+389,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+392,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+394,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+403,outcome,'1',1.0,label variant '1',mapped to 0/1
+407,outcome,'1',1.0,label variant '1',mapped to 0/1
+408,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+411,outcome,'1',1.0,label variant '1',mapped to 0/1
+413,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+421,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+423,outcome,'No',0.0,label variant 'No',mapped to 0/1
+424,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+425,outcome,'0',0.0,label variant '0',mapped to 0/1
+427,outcome,'1',1.0,label variant '1',mapped to 0/1
+431,outcome,'0',0.0,label variant '0',mapped to 0/1
+436,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+439,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+445,outcome,'0',0.0,label variant '0',mapped to 0/1
+446,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+449,outcome,'0',0.0,label variant '0',mapped to 0/1
+452,outcome,'0',0.0,label variant '0',mapped to 0/1
+454,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+457,outcome,'No',0.0,label variant 'No',mapped to 0/1
+459,outcome,'0',0.0,label variant '0',mapped to 0/1
+464,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+465,outcome,'No',0.0,label variant 'No',mapped to 0/1
+470,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+471,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+472,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+473,outcome,'0',0.0,label variant '0',mapped to 0/1
+475,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+476,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+477,outcome,'No',0.0,label variant 'No',mapped to 0/1
+478,outcome,'0',0.0,label variant '0',mapped to 0/1
+482,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+483,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+486,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+487,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+488,outcome,'1',1.0,label variant '1',mapped to 0/1
+490,outcome,'No',0.0,label variant 'No',mapped to 0/1
+495,outcome,'0',0.0,label variant '0',mapped to 0/1
+496,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+497,outcome,'0',0.0,label variant '0',mapped to 0/1
+499,outcome,'0',0.0,label variant '0',mapped to 0/1
+501,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+502,outcome,'0',0.0,label variant '0',mapped to 0/1
+503,outcome,'0',0.0,label variant '0',mapped to 0/1
+507,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+511,outcome,'0',0.0,label variant '0',mapped to 0/1
+512,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+515,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+516,outcome,'0',0.0,label variant '0',mapped to 0/1
+517,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+518,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+519,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+521,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+522,outcome,'0',0.0,label variant '0',mapped to 0/1
+523,outcome,'No',0.0,label variant 'No',mapped to 0/1
+524,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+526,outcome,'1',1.0,label variant '1',mapped to 0/1
+529,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+530,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+535,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+536,outcome,'0',0.0,label variant '0',mapped to 0/1
+537,outcome,'No',0.0,label variant 'No',mapped to 0/1
+538,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+539,outcome,'0',0.0,label variant '0',mapped to 0/1
+541,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+544,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+545,outcome,'1',1.0,label variant '1',mapped to 0/1
+549,outcome,'1',1.0,label variant '1',mapped to 0/1
+550,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+551,outcome,'0',0.0,label variant '0',mapped to 0/1
+555,outcome,'0',0.0,label variant '0',mapped to 0/1
+561,outcome,'No',0.0,label variant 'No',mapped to 0/1
+562,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+563,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+564,outcome,'1',1.0,label variant '1',mapped to 0/1
+568,outcome,'No',0.0,label variant 'No',mapped to 0/1
+571,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+581,outcome,'0',0.0,label variant '0',mapped to 0/1
+585,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+586,outcome,'No',0.0,label variant 'No',mapped to 0/1
+587,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+593,outcome,'1',1.0,label variant '1',mapped to 0/1
+596,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+600,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+602,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+603,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+608,outcome,'No',0.0,label variant 'No',mapped to 0/1
+611,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+614,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+618,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+619,outcome,'0',0.0,label variant '0',mapped to 0/1
+621,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+623,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+625,outcome,'0',0.0,label variant '0',mapped to 0/1
+627,outcome,'0',0.0,label variant '0',mapped to 0/1
+633,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+634,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+635,outcome,'0',0.0,label variant '0',mapped to 0/1
+636,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+639,outcome,'0',0.0,label variant '0',mapped to 0/1
+641,outcome,'1',1.0,label variant '1',mapped to 0/1
+642,outcome,'0',0.0,label variant '0',mapped to 0/1
+643,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+646,outcome,'0',0.0,label variant '0',mapped to 0/1
+650,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+651,outcome,'1',1.0,label variant '1',mapped to 0/1
+655,outcome,'No',0.0,label variant 'No',mapped to 0/1
+657,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+664,outcome,'1',1.0,label variant '1',mapped to 0/1
+665,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+667,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+668,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+669,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+670,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+671,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+678,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+679,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+680,outcome,'0',0.0,label variant '0',mapped to 0/1
+689,outcome,'No',0.0,label variant 'No',mapped to 0/1
+692,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+693,outcome,'0',0.0,label variant '0',mapped to 0/1
+702,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+703,outcome,'0',0.0,label variant '0',mapped to 0/1
+704,outcome,'1',1.0,label variant '1',mapped to 0/1
+705,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+706,outcome,'No',0.0,label variant 'No',mapped to 0/1
+711,outcome,'1',1.0,label variant '1',mapped to 0/1
+713,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+715,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+716,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+717,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+720,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+725,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+729,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+733,outcome,'Positive',1.0,label variant 'Positive',mapped to 0/1
+734,outcome,'1',1.0,label variant '1',mapped to 0/1
+738,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+741,outcome,'0',0.0,label variant '0',mapped to 0/1
+742,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+748,outcome,'Negative',0.0,label variant 'Negative',mapped to 0/1
+753,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+755,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+757,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+758,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+760,outcome,'Yes',1.0,label variant 'Yes',mapped to 0/1
+762,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+763,outcome,'0',0.0,label variant '0',mapped to 0/1
+764,outcome,'Pos',1.0,label variant 'Pos',mapped to 0/1
+765,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+766,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+768,outcome,'0',0.0,label variant '0',mapped to 0/1
+770,outcome,'0',0.0,label variant '0',mapped to 0/1
+771,outcome,' false ',0.0,label variant 'false',mapped to 0/1
+772,outcome,'0',0.0,label variant '0',mapped to 0/1
+773,outcome,' true ',1.0,label variant 'true',mapped to 0/1
+774,outcome,'0',0.0,label variant '0',mapped to 0/1
+778,outcome,'Neg',0.0,label variant 'Neg',mapped to 0/1
+78,glucose,0.0,,zero = disguised missing value,set to NaN (missing)
+185,glucose,0.0,,zero = disguised missing value,set to NaN (missing)
+345,glucose,0.0,,zero = disguised missing value,set to NaN (missing)
+352,glucose,0.0,,zero = disguised missing value,set to NaN (missing)
+505,glucose,0.0,,zero = disguised missing value,set to NaN (missing)
+10,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+18,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+52,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+63,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+81,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+84,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+175,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+196,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+225,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+264,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+303,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+335,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+339,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+350,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+360,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+429,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+433,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+438,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+456,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+471,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+487,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+497,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+525,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+536,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+538,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+592,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+604,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+607,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+622,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+646,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+700,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+706,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+709,blood_pressure,0.0,,zero = disguised missing value,set to NaN (missing)
+42,blood_pressure,np.float64(-999.0),,sentinel code -999,set to NaN (missing)
+161,blood_pressure,np.float64(-999.0),,sentinel code -999,set to NaN (missing)
+266,blood_pressure,np.float64(-999.0),,sentinel code -999,set to NaN (missing)
+269,blood_pressure,np.float64(-999.0),,sentinel code -999,set to NaN (missing)
+272,blood_pressure,np.float64(-999.0),,sentinel code -999,set to NaN (missing)
+482,blood_pressure,np.float64(-999.0),,sentinel code -999,set to NaN (missing)
+494,blood_pressure,np.float64(-999.0),,sentinel code -999,set to NaN (missing)
+648,blood_pressure,np.float64(-999.0),,sentinel code -999,set to NaN (missing)
+752,blood_pressure,np.float64(-999.0),,sentinel code -999,set to NaN (missing)
+5,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+8,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+10,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+12,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+13,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+14,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+15,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+18,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+20,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+24,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+25,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+29,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+32,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+36,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+39,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+44,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+47,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+49,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+52,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+61,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+63,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+64,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+65,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+67,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+70,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+75,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+79,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+81,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+84,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+87,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+93,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+96,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+103,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+104,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+105,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+107,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+109,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+116,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+118,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+119,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+120,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+126,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+127,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+132,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+134,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+141,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+143,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+146,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+151,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+154,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+157,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+167,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+170,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+171,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+173,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+179,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+181,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+182,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+183,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+186,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+187,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+193,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+195,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+196,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+199,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+204,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+210,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+222,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+224,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+225,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+229,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+233,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+236,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+238,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+242,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+245,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+249,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+253,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+254,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+264,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+267,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+269,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+271,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+272,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+275,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+277,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+281,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+283,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+286,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+287,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+297,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+302,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+303,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+306,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+307,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+320,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+322,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+330,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+335,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+336,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+339,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+340,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+342,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+346,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+347,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+350,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+353,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+354,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+357,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+358,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+364,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+366,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+369,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+381,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+394,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+397,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+401,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+403,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+404,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+407,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+409,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+410,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+411,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+421,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+429,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+433,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+436,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+438,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+440,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+442,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+446,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+454,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+456,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+459,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+464,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+467,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+471,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+476,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+477,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+487,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+492,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+497,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+498,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+499,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+508,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+512,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+515,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+516,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+520,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+521,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+525,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+526,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+527,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+532,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+534,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+536,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+538,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+539,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+540,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+555,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+560,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+562,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+563,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+567,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+573,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+574,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+580,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+581,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+586,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+589,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+590,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+592,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+595,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+599,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+601,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+604,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+607,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+618,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+619,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+622,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+625,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+627,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+629,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+630,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+631,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+633,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+635,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+637,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+638,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+639,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+644,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+645,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+646,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+656,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+661,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+663,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+677,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+678,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+679,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+680,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+681,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+686,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+687,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+689,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+693,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+694,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+697,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+700,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+702,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+706,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+709,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+711,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+717,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+727,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+731,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+732,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+734,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+737,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+742,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+746,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+752,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+753,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+760,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+761,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+762,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+765,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+769,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+772,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+773,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+774,skin_thickness,0.0,,zero = disguised missing value,set to NaN (missing)
+3,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+4,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+5,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+8,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+10,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+12,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+13,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+14,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+15,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+18,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+20,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+24,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+25,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+26,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+29,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+32,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+33,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+37,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+39,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+40,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+41,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+44,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+45,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+47,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+48,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+49,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+50,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+51,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+52,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+58,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+61,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+63,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+64,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+65,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+67,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+68,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+69,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+70,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+75,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+77,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+78,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+79,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+80,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+81,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+82,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+83,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+84,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+86,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+87,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+89,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+92,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+93,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+96,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+99,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+103,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+104,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+105,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+107,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+109,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+116,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+118,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+119,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+120,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+121,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+124,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+127,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+132,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+134,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+136,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+141,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+143,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+144,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+146,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+148,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+149,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+151,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+152,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+154,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+157,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+158,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+163,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+166,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+167,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+169,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+170,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+171,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+173,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+175,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+179,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+181,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+182,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+183,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+186,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+187,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+188,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+193,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+195,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+196,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+197,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+199,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+203,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+204,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+205,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+208,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+210,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+212,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+213,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+214,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+215,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+221,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+222,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+224,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+225,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+229,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+230,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+233,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+236,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+238,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+240,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+241,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+242,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+243,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+245,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+248,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+249,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+252,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+253,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+254,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+256,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+258,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+259,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+260,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+264,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+265,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+266,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+267,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+269,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+270,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+271,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+272,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+273,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+275,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+277,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+279,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+281,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+283,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+286,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+287,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+297,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+302,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+303,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+306,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+307,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+313,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+317,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+320,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+322,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+324,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+325,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+327,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+330,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+333,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+335,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+336,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+339,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+340,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+342,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+345,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+346,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+347,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+350,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+352,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+353,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+354,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+355,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+357,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+358,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+360,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+364,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+365,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+366,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+369,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+370,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+381,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+384,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+389,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+390,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+394,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+397,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+400,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+401,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+402,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+403,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+404,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+406,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+407,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+409,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+411,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+413,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+419,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+420,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+421,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+426,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+429,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+433,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+436,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+437,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+438,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+439,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+441,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+442,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+443,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+446,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+447,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+454,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+456,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+458,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+459,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+464,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+466,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+467,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+471,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+473,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+474,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+475,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+476,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+482,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+484,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+487,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+491,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+492,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+494,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+495,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+497,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+498,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+499,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+505,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+507,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+512,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+513,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+515,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+516,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+520,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+521,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+525,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+526,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+527,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+528,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+532,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+534,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+536,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+538,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+539,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+540,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+545,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+552,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+553,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+555,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+559,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+560,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+561,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+562,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+563,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+567,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+573,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+574,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+580,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+581,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+582,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+583,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+584,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+585,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+586,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+588,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+589,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+590,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+593,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+595,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+599,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+601,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+603,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+604,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+605,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+607,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+608,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+616,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+618,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+619,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+621,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+622,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+624,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+625,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+627,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+629,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+630,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+631,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+632,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+635,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+637,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+638,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+639,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+644,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+645,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+646,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+652,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+656,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+661,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+663,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+664,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+667,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+669,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+670,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+674,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+677,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+678,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+679,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+680,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+681,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+684,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+686,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+687,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+689,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+690,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+693,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+694,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+697,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+700,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+702,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+704,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+705,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+706,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+708,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+709,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+711,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+715,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+717,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+720,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+722,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+723,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+727,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+728,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+731,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+732,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+734,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+737,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+738,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+740,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+742,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+746,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+749,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+752,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+753,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+755,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+757,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+759,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+760,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+761,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+762,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+764,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+765,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+767,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+769,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+770,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+771,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+772,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+773,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+774,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+775,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+778,insulin,0.0,,zero = disguised missing value,set to NaN (missing)
+12,bmi,0.0,,zero = disguised missing value,set to NaN (missing)
+52,bmi,0.0,,zero = disguised missing value,set to NaN (missing)
+63,bmi,0.0,,zero = disguised missing value,set to NaN (missing)
+148,bmi,0.0,,zero = disguised missing value,set to NaN (missing)
+374,bmi,0.0,,zero = disguised missing value,set to NaN (missing)
+429,bmi,0.0,,zero = disguised missing value,set to NaN (missing)
+497,bmi,0.0,,zero = disguised missing value,set to NaN (missing)
+525,bmi,0.0,,zero = disguised missing value,set to NaN (missing)
+687,bmi,0.0,,zero = disguised missing value,set to NaN (missing)
+709,bmi,0.0,,zero = disguised missing value,set to NaN (missing)
+15,age,np.float64(500.0),,"outside plausible range [21, 100]",set to NaN (missing)
+91,age,np.float64(-25.0),,"outside plausible range [21, 100]",set to NaN (missing)
