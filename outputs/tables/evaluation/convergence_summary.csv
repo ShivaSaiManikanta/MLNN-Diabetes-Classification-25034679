@@ -1,5 +1,0 @@
-split,model,tuned_size,val_auc_at_tuned,train_auc_at_tuned,best_val_auc,size_at_best_val_auc,size_within_0_002_of_best,min_val_logloss,size_at_min_val_logloss,val_auc_at_max_size,train_auc_at_max_size,val_logloss_at_max_size
-80:20,Random Forest,513,0.8377,0.8986,0.8378,210,60,0.4934,440,0.8363,0.8982,0.4939
-70:30,Random Forest,208,0.8336,0.8965,0.8348,240,40,0.5012,240,0.8321,0.8963,0.5019
-80:20,XGBoost,121,0.8411,0.8995,0.8422,37,29,0.4951,204,0.8132,0.9467,0.5259
-70:30,XGBoost,108,0.8326,0.8744,0.8337,316,87,0.505,357,0.8182,0.9241,0.5223
