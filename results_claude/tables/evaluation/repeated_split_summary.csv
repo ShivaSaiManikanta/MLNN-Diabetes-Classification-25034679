@@ -1,8 +1,0 @@
-model,split,accuracy,accuracy,precision,precision,recall,recall,f1,f1,balanced_accuracy,balanced_accuracy,roc_auc,roc_auc,average_precision,average_precision
-,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
-Logistic regression,70:30,0.743,0.018,0.619,0.03,0.704,0.045,0.657,0.02,0.734,0.016,0.831,0.017,0.717,0.03
-Logistic regression,80:20,0.739,0.032,0.613,0.045,0.719,0.067,0.659,0.035,0.735,0.03,0.829,0.026,0.709,0.044
-Random Forest,70:30,0.763,0.028,0.641,0.039,0.745,0.058,0.687,0.035,0.759,0.029,0.837,0.026,0.722,0.042
-Random Forest,80:20,0.766,0.036,0.642,0.056,0.77,0.067,0.698,0.04,0.767,0.034,0.838,0.033,0.724,0.053
-XGBoost,70:30,0.76,0.032,0.63,0.042,0.771,0.058,0.692,0.039,0.762,0.033,0.838,0.027,0.73,0.044
-XGBoost,80:20,0.754,0.037,0.624,0.053,0.769,0.064,0.687,0.039,0.757,0.034,0.839,0.031,0.733,0.049

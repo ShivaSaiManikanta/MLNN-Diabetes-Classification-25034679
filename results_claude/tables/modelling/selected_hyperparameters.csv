@@ -1,5 +1,0 @@
-split,model,class_weight,max_depth,max_features,min_samples_leaf,n_estimators,colsample_bytree,gamma,learning_rate,min_child_weight,reg_lambda,subsample
-80:20,Random Forest,balanced_subsample,10,0.5,19.0,513,,,,,,
-80:20,XGBoost,,5,,,121,0.6062,0.1818,0.0173,10.0,0.1038,0.6092
-70:30,Random Forest,balanced_subsample,8,0.7,17.0,208,,,,,,
-70:30,XGBoost,,2,,,108,0.638,0.2963,0.0164,7.0,5.9835,0.6795
